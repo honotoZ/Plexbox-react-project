@@ -1,7 +1,7 @@
-import React from 'react'
 import netflixPhone from '../assets/hero-homepage-watchlist-02_21.webp'
 import netlflixLogo from '../assets/watch-these-location.webp'
 import watchlistLogo from '../assets/watchlist_button_bookmark.png'
+import React from 'react';
 
 function SaveContent() {
 
@@ -9,9 +9,6 @@ function SaveContent() {
         <>
             <div className='save-container'>
                 <div className='save1'>Save</div>
-                <div className='save2'>
-                    <div>One list to rule them all.</div>
-                </div>
                 <div className='save3'>
                     <div className="save3Img">
                         <img className="netflixPhone" src={netflixPhone} alt="netflixPhone" />
@@ -19,6 +16,7 @@ function SaveContent() {
                         <img className='watchlistLogo' src={watchlistLogo} alt="" />
                     </div>
                     <div className='save3Lastsection'>
+                        <h2>One list to rule them all.</h2>
                         <p>With a free Plex account you can keep a single, 
                         unified Watchlist for any movie or TV show you hear 
                         about, on any service—even theater releases! You can 

@@ -10,6 +10,7 @@ import secondSlide5 from '../assets/Images/Slider2/slider2-5.avif'
 import secondSlide6 from '../assets/Images/Slider2/slider2-6.avif'
 import thirdSlide from '../assets/Images/Slider4/slider4.webp'
 import { useState } from 'react'
+import ScrollWrapper from './ScrollWrapper'
 
 function Header() {
   const [index, setIndex] = useState(0)
@@ -79,13 +80,17 @@ function Header() {
   return (
     <div className='pageHeader'>
       <div className='firstSection'>
-        <h2>Meet your TV concierge.</h2>
-        <p>
-          Need something to watch? We’re on it. Plex combines free movies & TV
-          with the best free streaming services, so there’s always more to
-          discover.
-        </p>
-        <button>Start Streaming</button>
+        <ScrollWrapper animation="fade-down">
+          <h2>Meet your TV concierge.</h2>
+          <p>
+            Need something to watch? We’re on it. Plex combines free movies & TV
+            with the best free streaming services, so there’s always more to
+            discover.
+          </p>
+        </ScrollWrapper>
+        <ScrollWrapper animation="zoom-out" delay={500}>
+          <button>Start Streaming</button>
+        </ScrollWrapper> 
       </div>
 
       <div className='carousel-container'>

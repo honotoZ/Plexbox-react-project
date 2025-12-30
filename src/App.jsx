@@ -11,7 +11,7 @@ import ExtraContent from './Components/ExtraContent';
 import QnAcontent from './Components/QnAcontent';
 import PlexBlog from './Components/PlexBlog';
 import Footer from './Components/Footer';
-import ScrollWrapper from './Components/ScrollWrapper.jsx';
+// import ScrollWrapper from './Components/ScrollWrapper.jsx';
 
 function App() {
   return (
@@ -26,29 +26,29 @@ function App() {
         <MainContent/>
       {/* </ScrollWrapper> */}
 
-      <ScrollWrapper animation="fade-left" delay={400}>
+      {/* <ScrollWrapper animation="fade-left" delay={400}> */}
         <SaveContent/>
-      </ScrollWrapper>
+      {/* </ScrollWrapper> */}
 
-      <ScrollWrapper animation="fade-right" delay={600}>
+      {/* <ScrollWrapper animation="fade-right" delay={600}> */}
         <WatchContent/>
-      </ScrollWrapper>
+      {/* </ScrollWrapper> */}
 
-      <ScrollWrapper animation="fade-up" delay={800}>
+      {/* <ScrollWrapper animation="fade-up" delay={800}> */}
         <ExploreContent/>
-      </ScrollWrapper>
+      {/* </ScrollWrapper> */}
 
-      <ScrollWrapper animation="flip-left" delay={1000}>
+      {/* <ScrollWrapper animation="flip-left" delay={1000}> */}
         <ExtraContent/>
-      </ScrollWrapper>
+      {/* </ScrollWrapper> */}
 
-      <ScrollWrapper animation="fade-up" delay={1200}>
+      {/* <ScrollWrapper animation="fade-up" delay={1200}> */}
         <QnAcontent/>
-      </ScrollWrapper>
+      {/* </ScrollWrapper> */}
 
-      <ScrollWrapper animation="zoom-in-up" delay={1400}>
+      {/* <ScrollWrapper animation="zoom-in-up" delay={1400}> */}
         <PlexBlog/>
-      </ScrollWrapper>
+      {/* </ScrollWrapper> */}
 
       <Footer/>
     </>

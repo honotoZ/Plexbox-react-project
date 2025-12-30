@@ -1,6 +1,6 @@
 import { IoMdArrowDropdown } from "react-icons/io";
 import plexLogo from '../assets/pleximg-removebg-preview.png';
-import profilePic from '../assets/googleprofileIMG-removebg-preview.png';
+import profilePic from '../assets/profile-picture-cartoon.png';
 import { FaCaretDown } from "react-icons/fa";
 import { GiHamburgerMenu } from "react-icons/gi";
 import ScrollWrapper from "./ScrollWrapper";
@@ -32,7 +32,7 @@ function Navbar() {
                     <button>Open Plex</button>
                     <div className='customDropdown'>
                         <img className='profileImage' src={profilePic} alt="profileimage" />
-                        <span><IoMdArrowDropdown className="downarrow" style={{color:'white'}}/></span>
+                        {/* <span><IoMdArrowDropdown className="downarrow" style={{color:'white'}}/></span> */}
                     </div>
                 </div>
                 <GiHamburgerMenu className="hamburger" />                
